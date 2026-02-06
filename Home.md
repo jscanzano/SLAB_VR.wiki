@@ -70,7 +70,7 @@ During each session, a log file (csv, .txt) is saved with all the data needed fo
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | n | new trial start | trial number | --- | --- | --- | --- | --- |
 | t | new target position | x position (distance) | y position (height) | z position (left/right) | x rotation | y rotation | --- |
-| s | trial stimulus type | type (int) | --- | --- | --- | --- | [types go here] |
+| s | trial stimulus type | type (int) | --- | --- | --- | --- | 0=normal, 1=fog, 2=clutter, 4=contrastmod, 5=RDK |
 | p | animal position | x | y | z | heading angle | --- | logged once every frame |
 | l | animal lick | --- | --- | --- | --- | --- | --- |
 | r | reward dispensed | reward size (int) | --- | --- | --- | --- | --- |

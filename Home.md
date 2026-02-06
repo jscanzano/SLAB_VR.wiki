@@ -62,6 +62,8 @@ The other settings are ignored in basic usage.
 
 Note: Use the "r" key to dispense free rewards. You must be clicked into the game preview screen for the keyboard listener to catch keystrokes.
 
+Note: If playing the game on desktop, deactivate "ballmove" on the Mouse object and activate "mousemove". The Mouse object can now be controlled with wasd and mouse look. For more details see Hardware section.
+
 ### log file
 
 During each session, a log file (csv, .txt) is saved with all the data needed for behavior analysis. Several event types with associated data are logged alongside precise timestamps from the system clock. After the initialization lines, here's how the data are formatted. 
@@ -150,6 +152,7 @@ In Unity, scripts are attached to objects. This can make it difficult to find wh
 | task | Empty object to hold task_control script | task_control | main automation script for the game. controls trials, resets target and mouse positioning, determines target position, controls serial i/o with lickport arduino, automates blackouts and perturbations, runs trial timeout, maintains the log. If you're looking for something check here first. |
 | mouse | Player object | ballmove | handles serial i/o with treadmill arduino, drives mouse movement |
 |   |   | Positionlogger | sends mouse position data to task_control for logging | 
+|   |   | mousemove | controls Mouse object with keyboard and mouse for development | 
 | target | target object | targetbehavior | detects collision with mouse and sends "hit" message to task_control |
 | cameras (child on mouse) | camera object on mouse object. each renders one screen on rig. | cameracontrol | holds function to calculate mean gray value on screen |
 |   |   | customcamshader | applies contrastmod shader to camera|
